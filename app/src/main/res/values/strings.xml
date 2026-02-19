@@ -1,4 +1,9 @@
 <resources>
     <string name="app_name">MyCinema_CampaDavid</string>
     <string name="sample_data">Pelicula de mapaches, trata de una guerra socioeconómica entre el crimen organizado y la iglesia. Es para mayores de edad poorque es demasiado gore.</string>
+    <string name="login">Iniciar sesion</string>
+    <string name="forgot_password">Olvidaste contraseña</string>
+    <string name="sign_up">No tienes cuenta? Registrate</string>
+    <string name="go">Entrar</string>
+
 </resources>

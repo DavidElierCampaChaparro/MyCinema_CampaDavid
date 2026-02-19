@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="off_white">#BABABA</color>
+    <color name="magenta">#EC407A</color>
+    <color name="dark_grey">#212020</color>
+    <color name="oxford_blue">#060B33</color>
+    <color name="mustard">#FFB300</color>
 </resources>

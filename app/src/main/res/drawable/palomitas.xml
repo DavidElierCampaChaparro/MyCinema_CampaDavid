@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Palomitas (parte superior) -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="
+            M32,48
+            C24,32 40,20 52,28
+            C60,16 80,20 84,36
+            C96,28 112,44 96,56
+            C104,64 88,76 76,68
+            C64,80 48,68 52,60
+            C36,68 24,60 32,48 Z" />
+
+    <!-- Caja roja -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="
+            M40,56
+            L88,56
+            L80,112
+            L48,112 Z" />
+
+    <!-- Franjas blancas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M52,56 L60,56 L56,112 L48,112 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M68,56 L76,56 L72,112 L64,112 Z" />
+
+    <!-- Borde superior de la caja -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="
+            M40,56
+            L88,56
+            L84,64
+            L44,64 Z" />
+
+</vector>
